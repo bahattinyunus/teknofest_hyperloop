@@ -133,3 +133,7 @@ python src/core/main_brain.py
     <i>"Gelecek, Of'un azmi ve Türk Gençliğinin ellerinde hızlanarak geliyor."</i><br>
     <b>TEKNOFEST 2026 HYPERLOOP TEAM - OF/TRABZON</b>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
