@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-hyperloop-yolcugok`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -115,8 +119,8 @@ Projemiz, dünya genelindeki Hyperloop ekosistemiyle teknik olarak kıyaslanabil
 ### Hızlı Görev Başlatma (Quick Start)
 ```bash
 # Depoyu yerel makinenize çekin
-git clone https://github.com/bahattinyunus/teknofest_hyperloop.git
-cd teknofest_hyperloop
+git clone https://github.com/bahattinyunus/teknofest-hyperloop-yolcugok.git
+cd teknofest-hyperloop-yolcugok
 
 # Simülasyon ortamını hazırlayın
 pip install -r requirements.txt
